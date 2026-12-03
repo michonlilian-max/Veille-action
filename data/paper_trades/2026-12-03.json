@@ -14,7 +14,50 @@
       "status": "OrderStatus.PENDING_NEW"
     }
   ],
-  "exits": [],
+  "exits": [
+    {
+      "ticker": "BAC",
+      "reason": "stop_loss",
+      "unrealized_plpc": -7.76,
+      "market_value": 2868.59,
+      "order_id": "111afb15-a547-40d9-8f54-e27369c469e2"
+    },
+    {
+      "ticker": "MRNA",
+      "reason": "take_profit",
+      "unrealized_plpc": 17.88,
+      "market_value": 832.67,
+      "order_id": "3fd4bb96-53d9-4ed2-a5d0-846acd8e1f44"
+    },
+    {
+      "ticker": "NVDA",
+      "reason": "stop_loss",
+      "unrealized_plpc": -30.4,
+      "market_value": 27282.73,
+      "order_id": "507d07d3-894d-4476-8195-3505a8cd01f8"
+    },
+    {
+      "ticker": "SPG",
+      "reason": "take_profit",
+      "unrealized_plpc": 12.45,
+      "market_value": 1437.84,
+      "order_id": "c9e90794-558e-44ae-a20d-55cc868ee9ee"
+    },
+    {
+      "ticker": "TPL",
+      "reason": "stop_loss",
+      "unrealized_plpc": -21.0,
+      "market_value": 2656.36,
+      "order_id": "fce19aaf-d9c8-4268-aba6-ab9c22a77c8e"
+    },
+    {
+      "ticker": "TSM",
+      "reason": "stop_loss",
+      "unrealized_plpc": -10.22,
+      "market_value": 35194.19,
+      "order_id": "35ae6d1a-02c2-4309-9ee6-fd1d38c15398"
+    }
+  ],
   "equity_at_open": 88835.04,
   "equity_at_close": null
 }
