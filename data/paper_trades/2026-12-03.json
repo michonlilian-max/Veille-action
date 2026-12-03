@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-03",
+  "entries": [
+    {
+      "ticker": "MU",
+      "notional": 5639.33,
+      "order_id": "b348e48e-3f95-45f4-8ca8-820e0474150f",
+      "status": "OrderStatus.PENDING_NEW"
+    },
+    {
+      "ticker": "COHR",
+      "notional": 5639.33,
+      "order_id": "5a830c71-402d-4c4d-a320-1dd4976a88ce",
+      "status": "OrderStatus.PENDING_NEW"
+    }
+  ],
+  "exits": [],
+  "equity_at_open": 88835.04,
+  "equity_at_close": null
+}
