@@ -1,51 +1,51 @@
 {
-  "computed_at": "2026-10-23T23:56:14.439550+00:00",
-  "total_observations": 690,
-  "days_covered": 23,
+  "computed_at": "2026-12-03T21:07:14.911740+00:00",
+  "total_observations": 720,
+  "days_covered": 24,
   "top_n_per_day": 30,
-  "market_base_rate_pct_positive": 44.7,
+  "market_base_rate_pct_positive": 45.0,
   "signals": {
     "sentiment_x": {
-      "n": 686,
+      "n": 716,
       "correlation_with_next_day_return": null,
-      "hit_rate_when_high_pct": 45.5,
+      "hit_rate_when_high_pct": 45.9,
       "hit_rate_when_low_pct": null
     },
     "volume_spike": {
-      "n": 686,
-      "correlation_with_next_day_return": -0.133,
-      "hit_rate_when_high_pct": 49.0,
-      "hit_rate_when_low_pct": 41.9
+      "n": 716,
+      "correlation_with_next_day_return": -0.121,
+      "hit_rate_when_high_pct": 49.4,
+      "hit_rate_when_low_pct": 42.4
     },
     "sentiment_social": {
-      "n": 686,
-      "correlation_with_next_day_return": 0.073,
-      "hit_rate_when_high_pct": 45.3,
-      "hit_rate_when_low_pct": 45.7
+      "n": 716,
+      "correlation_with_next_day_return": 0.078,
+      "hit_rate_when_high_pct": 45.8,
+      "hit_rate_when_low_pct": 46.1
     },
     "news_volume": {
-      "n": 686,
-      "correlation_with_next_day_return": 0.021,
-      "hit_rate_when_high_pct": 47.0,
-      "hit_rate_when_low_pct": 43.8
+      "n": 716,
+      "correlation_with_next_day_return": 0.023,
+      "hit_rate_when_high_pct": 47.2,
+      "hit_rate_when_low_pct": 44.5
     },
     "insider_buying": {
-      "n": 686,
-      "correlation_with_next_day_return": -0.034,
-      "hit_rate_when_high_pct": 45.5,
+      "n": 716,
+      "correlation_with_next_day_return": -0.033,
+      "hit_rate_when_high_pct": 45.9,
       "hit_rate_when_low_pct": null
     },
     "institutional_13f": {
-      "n": 686,
-      "correlation_with_next_day_return": -0.016,
-      "hit_rate_when_high_pct": 45.7,
-      "hit_rate_when_low_pct": 41.5
+      "n": 716,
+      "correlation_with_next_day_return": 0.008,
+      "hit_rate_when_high_pct": 46.4,
+      "hit_rate_when_low_pct": 38.6
     },
     "score": {
-      "n": 686,
-      "correlation_with_next_day_return": -0.09,
-      "hit_rate_when_high_pct": 44.5,
-      "hit_rate_when_low_pct": 46.5
+      "n": 716,
+      "correlation_with_next_day_return": -0.069,
+      "hit_rate_when_high_pct": 45.2,
+      "hit_rate_when_low_pct": 46.8
     }
   },
   "note": "hit_rate_when_high_pct / _low_pct : proportion de tickers avec un mouvement réel positif le jour suivant, parmi ceux où ce signal était au-dessus / en-dessous de la médiane du jour (top GROK_TOP_N). À comparer à market_base_rate_pct_positive (taux de base sur toute la watchlist ce jour-là) — un hit_rate proche du taux de base veut dire que le signal n'apporte pas d'avantage directionnel mesurable."
