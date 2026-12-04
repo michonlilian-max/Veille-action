@@ -1,0 +1,431 @@
+{
+  "date": "2026-12-04",
+  "reference_run": "2026-12-04T08:18:19.986723+00:00",
+  "base_rate": {
+    "positive_count": 258,
+    "total_count": 499,
+    "pct_positive": 51.7
+  },
+  "entries": [
+    {
+      "ticker": "BIIB",
+      "predicted_score": 35.5,
+      "predicted_detail": {
+        "sentiment_social": 36.4,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 100.0,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 18.71,
+      "actual_volume_ratio": 4.84
+    },
+    {
+      "ticker": "DXCM",
+      "predicted_score": 31.7,
+      "predicted_detail": {
+        "sentiment_social": 45.5,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 74.2,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -15.92,
+      "actual_volume_ratio": 3.87
+    },
+    {
+      "ticker": "COHR",
+      "predicted_score": 30.3,
+      "predicted_detail": {
+        "sentiment_social": 59.1,
+        "news_volume": 0.0,
+        "insider_buying": 66.3,
+        "institutional_13f": 100.0,
+        "volume_spike": 7.6,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 3.61,
+      "actual_volume_ratio": 0.6
+    },
+    {
+      "ticker": "SKYD",
+      "predicted_score": 27.3,
+      "predicted_detail": {
+        "sentiment_social": 54.5,
+        "news_volume": 0.0,
+        "insider_buying": 51.2,
+        "institutional_13f": 100.0,
+        "volume_spike": 7.3,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -0.78,
+      "actual_volume_ratio": 0.66
+    },
+    {
+      "ticker": "IBM",
+      "predicted_score": 26.4,
+      "predicted_detail": {
+        "sentiment_social": 50.0,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 44.6,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 8.71,
+      "actual_volume_ratio": 2.91
+    },
+    {
+      "ticker": "VTRS",
+      "predicted_score": 26.4,
+      "predicted_detail": {
+        "sentiment_social": 100.0,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 6.9,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 0.56,
+      "actual_volume_ratio": 0.63
+    },
+    {
+      "ticker": "FFIV",
+      "predicted_score": 25.9,
+      "predicted_detail": {
+        "sentiment_social": 31.8,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 55.4,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 18.14,
+      "actual_volume_ratio": 2.72
+    },
+    {
+      "ticker": "ETN",
+      "predicted_score": 25.1,
+      "predicted_detail": {
+        "sentiment_social": 22.7,
+        "news_volume": 0.0,
+        "insider_buying": 68.6,
+        "institutional_13f": 100.0,
+        "volume_spike": 7.0,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 1.11,
+      "actual_volume_ratio": 0.62
+    },
+    {
+      "ticker": "BG",
+      "predicted_score": 24.9,
+      "predicted_detail": {
+        "sentiment_social": 36.4,
+        "news_volume": 0.0,
+        "insider_buying": 52.3,
+        "institutional_13f": 100.0,
+        "volume_spike": 8.2,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -0.12,
+      "actual_volume_ratio": 0.76
+    },
+    {
+      "ticker": "BMY",
+      "predicted_score": 24.7,
+      "predicted_detail": {
+        "sentiment_social": 86.4,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 8.7,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 0.08,
+      "actual_volume_ratio": 0.81
+    },
+    {
+      "ticker": "REGN",
+      "predicted_score": 24.3,
+      "predicted_detail": {
+        "sentiment_social": 86.4,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 6.8,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 0.28,
+      "actual_volume_ratio": 0.63
+    },
+    {
+      "ticker": "BAC",
+      "predicted_score": 23.4,
+      "predicted_detail": {
+        "sentiment_social": 36.4,
+        "news_volume": 0.0,
+        "insider_buying": 100.0,
+        "institutional_13f": 3.0,
+        "volume_spike": 13.3,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -2.08,
+      "actual_volume_ratio": 1.13
+    },
+    {
+      "ticker": "HOOD",
+      "predicted_score": 23.3,
+      "predicted_detail": {
+        "sentiment_social": 40.9,
+        "news_volume": 0.0,
+        "insider_buying": 22.5,
+        "institutional_13f": 100.0,
+        "volume_spike": 19.1,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -2.94,
+      "actual_volume_ratio": 1.56
+    },
+    {
+      "ticker": "WMB",
+      "predicted_score": 23.3,
+      "predicted_detail": {
+        "sentiment_social": 50.0,
+        "news_volume": 0.0,
+        "insider_buying": 41.1,
+        "institutional_13f": 60.0,
+        "volume_spike": 18.2,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 2.13,
+      "actual_volume_ratio": 1.54
+    },
+    {
+      "ticker": "IRM",
+      "predicted_score": 23.2,
+      "predicted_detail": {
+        "sentiment_social": 72.7,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 11.5,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -0.41,
+      "actual_volume_ratio": 1.06
+    },
+    {
+      "ticker": "CRM",
+      "predicted_score": 23.0,
+      "predicted_detail": {
+        "sentiment_social": 27.3,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 44.4,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -4.93,
+      "actual_volume_ratio": 3.34
+    },
+    {
+      "ticker": "STE",
+      "predicted_score": 22.9,
+      "predicted_detail": {
+        "sentiment_social": 77.3,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 6.4,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -0.99,
+      "actual_volume_ratio": 0.57
+    },
+    {
+      "ticker": "TROW",
+      "predicted_score": 22.6,
+      "predicted_detail": {
+        "sentiment_social": 72.7,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 8.5,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 0.51,
+      "actual_volume_ratio": 0.78
+    },
+    {
+      "ticker": "DECK",
+      "predicted_score": 22.2,
+      "predicted_detail": {
+        "sentiment_social": 68.2,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 10.1,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -0.58,
+      "actual_volume_ratio": 0.92
+    },
+    {
+      "ticker": "FTNT",
+      "predicted_score": 22.1,
+      "predicted_detail": {
+        "sentiment_social": 40.9,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 29.6,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 11.32,
+      "actual_volume_ratio": 1.77
+    },
+    {
+      "ticker": "VICI",
+      "predicted_score": 22.1,
+      "predicted_detail": {
+        "sentiment_social": 64.7,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 12.0,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -0.33,
+      "actual_volume_ratio": 1.11
+    },
+    {
+      "ticker": "AKAM",
+      "predicted_score": 21.8,
+      "predicted_detail": {
+        "sentiment_social": 45.5,
+        "news_volume": 0.0,
+        "insider_buying": 6.9,
+        "institutional_13f": 100.0,
+        "volume_spike": 19.5,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 6.81,
+      "actual_volume_ratio": 1.36
+    },
+    {
+      "ticker": "COIN",
+      "predicted_score": 21.8,
+      "predicted_detail": {
+        "sentiment_social": 18.2,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 45.2,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -9.92,
+      "actual_volume_ratio": 2.83
+    },
+    {
+      "ticker": "GIS",
+      "predicted_score": 21.5,
+      "predicted_detail": {
+        "sentiment_social": 59.1,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 13.0,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -1.19,
+      "actual_volume_ratio": 1.15
+    },
+    {
+      "ticker": "KHC",
+      "predicted_score": 21.5,
+      "predicted_detail": {
+        "sentiment_social": 59.1,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 13.0,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -0.39,
+      "actual_volume_ratio": 1.19
+    },
+    {
+      "ticker": "F",
+      "predicted_score": 21.3,
+      "predicted_detail": {
+        "sentiment_social": 54.5,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 15.6,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -1.31,
+      "actual_volume_ratio": 1.37
+    },
+    {
+      "ticker": "LMT",
+      "predicted_score": 21.1,
+      "predicted_detail": {
+        "sentiment_social": 59.1,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 11.0,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 1.92,
+      "actual_volume_ratio": 0.94
+    },
+    {
+      "ticker": "PFE",
+      "predicted_score": 20.9,
+      "predicted_detail": {
+        "sentiment_social": 63.6,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 6.7,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": -1.01,
+      "actual_volume_ratio": 0.6
+    },
+    {
+      "ticker": "SMCI",
+      "predicted_score": 20.9,
+      "predicted_detail": {
+        "sentiment_social": 54.5,
+        "news_volume": 0.0,
+        "insider_buying": 5.6,
+        "institutional_13f": 100.0,
+        "volume_spike": 9.5,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 1.37,
+      "actual_volume_ratio": 0.83
+    },
+    {
+      "ticker": "HWM",
+      "predicted_score": 20.7,
+      "predicted_detail": {
+        "sentiment_social": 63.6,
+        "news_volume": 0.0,
+        "insider_buying": 0.0,
+        "institutional_13f": 100.0,
+        "volume_spike": 5.9,
+        "sentiment_x": 0.0
+      },
+      "actual_change_pct": 1.5,
+      "actual_volume_ratio": 0.51
+    }
+  ]
+}
