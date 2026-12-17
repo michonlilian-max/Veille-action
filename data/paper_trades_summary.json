@@ -1,61 +1,31 @@
 {
-  "computed_at": "2026-12-03T17:26:11.638420+00:00",
+  "computed_at": "2026-12-17T19:54:02.551539+00:00",
   "starting_equity": 101963.48,
-  "current_equity": 88562.0,
-  "total_return_pct": -13.14,
+  "current_equity": 89142.35,
+  "total_return_pct": -12.57,
   "current_holdings": [
     {
-      "ticker": "BAC",
-      "unrealized_plpc": -7.76,
-      "market_value": 2677.69
-    },
-    {
       "ticker": "C",
-      "unrealized_plpc": -3.23,
-      "market_value": 3277.82
+      "unrealized_plpc": -11.46,
+      "market_value": 1374.09
     },
     {
       "ticker": "COHR",
-      "unrealized_plpc": -1.15,
-      "market_value": 5574.42
-    },
-    {
-      "ticker": "MRNA",
-      "unrealized_plpc": 17.88,
-      "market_value": 361.76
+      "unrealized_plpc": 3.58,
+      "market_value": 5841.37
     },
     {
       "ticker": "MU",
-      "unrealized_plpc": -0.73,
-      "market_value": 5597.9
-    },
-    {
-      "ticker": "NVDA",
-      "unrealized_plpc": -30.4,
-      "market_value": 3229.42
+      "unrealized_plpc": 9.42,
+      "market_value": 6170.6
     },
     {
       "ticker": "SCHW",
-      "unrealized_plpc": -0.64,
-      "market_value": 3604.46
-    },
-    {
-      "ticker": "SPG",
-      "unrealized_plpc": 12.45,
-      "market_value": 1437.84
-    },
-    {
-      "ticker": "TPL",
-      "unrealized_plpc": -21.0,
-      "market_value": 2656.36
-    },
-    {
-      "ticker": "TSM",
-      "unrealized_plpc": -10.2,
-      "market_value": 35200.71
+      "unrealized_plpc": 0.23,
+      "market_value": 3636.26
     }
   ],
-  "days_tracked": 31,
+  "days_tracked": 32,
   "history": [
     {
       "date": "2026-08-21",
@@ -595,6 +565,24 @@
           "ticker": "TSM",
           "reason": "stop_loss",
           "unrealized_plpc": -10.22
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "equity_at_open": null,
+      "equity_at_close": 89142.35,
+      "entries": [],
+      "exits": [
+        {
+          "ticker": "C",
+          "reason": "stop_loss",
+          "unrealized_plpc": -11.46
+        },
+        {
+          "ticker": "MU",
+          "reason": "take_profit",
+          "unrealized_plpc": 9.41
         }
       ]
     }

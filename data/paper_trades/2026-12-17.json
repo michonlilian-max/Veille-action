@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-17",
+  "entries": [],
+  "exits": [
+    {
+      "ticker": "C",
+      "reason": "stop_loss",
+      "unrealized_plpc": -11.46,
+      "market_value": 2998.9,
+      "order_id": "2bd84cd1-906f-4005-9565-50dd950da04d"
+    },
+    {
+      "ticker": "MU",
+      "reason": "take_profit",
+      "unrealized_plpc": 9.41,
+      "market_value": 6170.01,
+      "order_id": "7b87cad5-1507-4532-9b36-bff2add09310"
+    }
+  ],
+  "equity_at_open": null,
+  "equity_at_close": 89142.35
+}
