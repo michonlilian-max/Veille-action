@@ -1,31 +1,21 @@
 {
-  "computed_at": "2026-12-17T19:54:02.551539+00:00",
+  "computed_at": "2026-12-18T19:58:47.471761+00:00",
   "starting_equity": 101963.48,
-  "current_equity": 89142.35,
-  "total_return_pct": -12.57,
+  "current_equity": 89326.98,
+  "total_return_pct": -12.39,
   "current_holdings": [
     {
-      "ticker": "C",
-      "unrealized_plpc": -11.46,
-      "market_value": 1374.09
-    },
-    {
       "ticker": "COHR",
-      "unrealized_plpc": 3.58,
-      "market_value": 5841.37
-    },
-    {
-      "ticker": "MU",
-      "unrealized_plpc": 9.42,
-      "market_value": 6170.6
+      "unrealized_plpc": 6.03,
+      "market_value": 5979.33
     },
     {
       "ticker": "SCHW",
-      "unrealized_plpc": 0.23,
-      "market_value": 3636.26
+      "unrealized_plpc": 1.57,
+      "market_value": 3684.66
     }
   ],
-  "days_tracked": 32,
+  "days_tracked": 33,
   "history": [
     {
       "date": "2026-08-21",
@@ -585,6 +575,13 @@
           "unrealized_plpc": 9.41
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "equity_at_open": null,
+      "equity_at_close": 89326.98,
+      "entries": [],
+      "exits": []
     }
   ],
   "note": "Portefeuille SIMULÉ (paper trading Alpaca, aucun argent réel). Positions flexibles : achetées dans le top PAPER_TRADING_TOP_N du score du matin, revendues automatiquement au-delà de PAPER_TRADING_TAKE_PROFIT_PCT de gain ou PAPER_TRADING_STOP_LOSS_PCT de perte — peuvent être tenues plusieurs jours entre ces deux seuils."
