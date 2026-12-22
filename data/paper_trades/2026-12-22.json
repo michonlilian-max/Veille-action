@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-22",
+  "entries": [],
+  "exits": [
+    {
+      "ticker": "COHR",
+      "reason": "stop_loss",
+      "unrealized_plpc": -10.15,
+      "market_value": 5066.76,
+      "order_id": "85f4362c-3174-4e16-a5b8-090cf23de7c3"
+    }
+  ],
+  "equity_at_open": null,
+  "equity_at_close": 88469.81
+}
