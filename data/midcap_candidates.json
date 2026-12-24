@@ -1,368 +1,368 @@
 {
-  "generated_at": "2026-12-23T09:35:34.265688+00:00",
-  "sp500_floor_market_cap": 9628679808.0,
+  "generated_at": "2026-12-24T09:51:50.872855+00:00",
+  "sp500_floor_market_cap": 9696632038.0,
   "sp500_floor_sample_size": 20,
   "eligible_count": 364,
   "total_midcap_count": 399,
   "candidates": [
     {
       "ticker": "LSCC",
-      "score": 59.6,
-      "market_cap": 26650251264.0,
-      "market_cap_vs_sp500_floor_pct": 276.8,
-      "trailing_eps": 0.31,
-      "news_count": 34,
+      "score": 63.6,
+      "market_cap": 26155304960.0,
+      "market_cap_vs_sp500_floor_pct": 269.7,
+      "trailing_eps": 0.32,
+      "news_count": 46,
       "insider_buys": 0,
-      "price": 190.08,
-      "change_pct": 2.7,
-      "volume_ratio": 0.92,
+      "price": 183.9,
+      "change_pct": -1.86,
+      "volume_ratio": 1.25,
       "detail": {
-        "cap_proximity": 91.2,
-        "news_volume": 33.7,
+        "cap_proximity": 86.8,
+        "news_volume": 63.7,
         "insider_buying": 0.0,
-        "volume_spike": 72.2
+        "volume_spike": 74.9
       }
     },
     {
       "ticker": "ATI",
-      "score": 57.4,
-      "market_cap": 29211389952.0,
-      "market_cap_vs_sp500_floor_pct": 303.4,
-      "trailing_eps": 3.98,
-      "news_count": 22,
-      "insider_buys": 0,
-      "price": 216.01,
-      "change_pct": 1.88,
-      "volume_ratio": 0.55,
-      "detail": {
-        "cap_proximity": 100.0,
-        "news_volume": 16.2,
-        "insider_buying": 0.0,
-        "volume_spike": 41.6
-      }
-    },
-    {
-      "ticker": "UTHR",
-      "score": 52.7,
-      "market_cap": 23693813760.0,
-      "market_cap_vs_sp500_floor_pct": 246.1,
-      "trailing_eps": 26.98,
+      "score": 57.8,
+      "market_cap": 30128193536.0,
+      "market_cap_vs_sp500_floor_pct": 310.7,
+      "trailing_eps": 4.0,
       "news_count": 20,
       "insider_buys": 0,
-      "price": 561.06,
-      "change_pct": -0.03,
-      "volume_ratio": 1.21,
-      "detail": {
-        "cap_proximity": 81.1,
-        "news_volume": 18.8,
-        "insider_buying": 0.0,
-        "volume_spike": 83.8
-      }
-    },
-    {
-      "ticker": "THC",
-      "score": 52.0,
-      "market_cap": 24596670464.0,
-      "market_cap_vs_sp500_floor_pct": 255.5,
-      "trailing_eps": 34.85,
-      "news_count": 5,
-      "insider_buys": 0,
-      "price": 304.07,
-      "change_pct": 2.3,
-      "volume_ratio": 1.15,
-      "detail": {
-        "cap_proximity": 84.2,
-        "news_volume": 5.1,
-        "insider_buying": 0.0,
-        "volume_spike": 88.6
-      }
-    },
-    {
-      "ticker": "NLY",
-      "score": 51.9,
-      "market_cap": 14307591168.0,
-      "market_cap_vs_sp500_floor_pct": 148.6,
-      "trailing_eps": 1.44,
-      "news_count": 7,
-      "insider_buys": 1,
-      "price": 18.11,
-      "change_pct": 3.37,
-      "volume_ratio": 0.71,
-      "detail": {
-        "cap_proximity": 49.0,
-        "news_volume": 8.5,
-        "insider_buying": 100.0,
-        "volume_spike": 57.3
-      }
-    },
-    {
-      "ticker": "MTSI",
-      "score": 51.1,
-      "market_cap": 19643793408.0,
-      "market_cap_vs_sp500_floor_pct": 204.0,
-      "trailing_eps": 4.15,
-      "news_count": 52,
-      "insider_buys": 0,
-      "price": 265.71,
-      "change_pct": -2.24,
-      "volume_ratio": 1.19,
-      "detail": {
-        "cap_proximity": 67.2,
-        "news_volume": 41.9,
-        "insider_buying": 0.0,
-        "volume_spike": 91.5
-      }
-    },
-    {
-      "ticker": "RGLD",
-      "score": 49.9,
-      "market_cap": 21601941504.0,
-      "market_cap_vs_sp500_floor_pct": 224.3,
-      "trailing_eps": 10.27,
-      "news_count": 43,
-      "insider_buys": 0,
-      "price": 256.34,
-      "change_pct": -0.01,
-      "volume_ratio": 0.48,
-      "detail": {
-        "cap_proximity": 74.0,
-        "news_volume": 48.0,
-        "insider_buying": 0.0,
-        "volume_spike": 33.2
-      }
-    },
-    {
-      "ticker": "SITM",
-      "score": 49.3,
-      "market_cap": 14772557824.0,
-      "market_cap_vs_sp500_floor_pct": 153.4,
-      "trailing_eps": 0.32,
-      "news_count": 77,
-      "insider_buys": 0,
-      "price": 172.34,
-      "change_pct": -1.6,
+      "price": 221.82,
+      "change_pct": 3.14,
       "volume_ratio": 0.53,
       "detail": {
-        "cap_proximity": 50.6,
-        "news_volume": 100.0,
+        "cap_proximity": 100.0,
+        "news_volume": 22.0,
         "insider_buying": 0.0,
-        "volume_spike": 39.6
-      }
-    },
-    {
-      "ticker": "USFD",
-      "score": 48.6,
-      "market_cap": 23626829824.0,
-      "market_cap_vs_sp500_floor_pct": 245.4,
-      "trailing_eps": 3.58,
-      "news_count": 0,
-      "insider_buys": 0,
-      "price": 109.36,
-      "change_pct": -0.81,
-      "volume_ratio": 1.13,
-      "detail": {
-        "cap_proximity": 80.9,
-        "news_volume": 0.0,
-        "insider_buying": 0.0,
-        "volume_spike": 81.3
-      }
-    },
-    {
-      "ticker": "ENTG",
-      "score": 48.6,
-      "market_cap": 22113216512.0,
-      "market_cap_vs_sp500_floor_pct": 229.7,
-      "trailing_eps": 2.37,
-      "news_count": 12,
-      "insider_buys": 0,
-      "price": 156.83,
-      "change_pct": -1.95,
-      "volume_ratio": 1.01,
-      "detail": {
-        "cap_proximity": 75.7,
-        "news_volume": 15.5,
-        "insider_buying": 0.0,
-        "volume_spike": 76.6
-      }
-    },
-    {
-      "ticker": "FTI",
-      "score": 47.7,
-      "market_cap": 23858814976.0,
-      "market_cap_vs_sp500_floor_pct": 247.8,
-      "trailing_eps": 3.18,
-      "news_count": 4,
-      "insider_buys": 0,
-      "price": 61.24,
-      "change_pct": 0.41,
-      "volume_ratio": 0.82,
-      "detail": {
-        "cap_proximity": 81.7,
-        "news_volume": 5.1,
-        "insider_buying": 0.0,
-        "volume_spike": 57.8
-      }
-    },
-    {
-      "ticker": "RS",
-      "score": 44.3,
-      "market_cap": 20699226112.0,
-      "market_cap_vs_sp500_floor_pct": 215.0,
-      "trailing_eps": 21.45,
-      "news_count": 13,
-      "insider_buys": 0,
-      "price": 406.31,
-      "change_pct": 0.79,
-      "volume_ratio": 0.72,
-      "detail": {
-        "cap_proximity": 70.9,
-        "news_volume": 18.4,
-        "insider_buying": 0.0,
-        "volume_spike": 51.7
-      }
-    },
-    {
-      "ticker": "TOST",
-      "score": 44.2,
-      "market_cap": 19295008768.0,
-      "market_cap_vs_sp500_floor_pct": 200.4,
-      "trailing_eps": 0.9,
-      "news_count": 49,
-      "insider_buys": 0,
-      "price": 33.45,
-      "change_pct": 1.3,
-      "volume_ratio": 0.64,
-      "detail": {
-        "cap_proximity": 66.1,
-        "news_volume": 32.2,
-        "insider_buying": 0.0,
-        "volume_spike": 47.1
-      }
-    },
-    {
-      "ticker": "XPO",
-      "score": 43.9,
-      "market_cap": 21932800000.0,
-      "market_cap_vs_sp500_floor_pct": 227.8,
-      "trailing_eps": 4.27,
-      "news_count": 7,
-      "insider_buys": 0,
-      "price": 188.44,
-      "change_pct": 0.87,
-      "volume_ratio": 0.59,
-      "detail": {
-        "cap_proximity": 75.1,
-        "news_volume": 10.7,
-        "insider_buying": 0.0,
-        "volume_spike": 42.6
-      }
-    },
-    {
-      "ticker": "VNOM",
-      "score": 43.8,
-      "market_cap": 20704641024.0,
-      "market_cap_vs_sp500_floor_pct": 215.0,
-      "trailing_eps": 1.29,
-      "news_count": 5,
-      "insider_buys": 0,
-      "price": 38.99,
-      "change_pct": 0.18,
-      "volume_ratio": 1.08,
-      "detail": {
-        "cap_proximity": 70.9,
-        "news_volume": 4.2,
-        "insider_buying": 0.0,
-        "volume_spike": 75.3
-      }
-    },
-    {
-      "ticker": "WWD",
-      "score": 41.2,
-      "market_cap": 21602537472.0,
-      "market_cap_vs_sp500_floor_pct": 224.4,
-      "trailing_eps": 9.51,
-      "news_count": 0,
-      "insider_buys": 0,
-      "price": 369.58,
-      "change_pct": 1.49,
-      "volume_ratio": 0.57,
-      "detail": {
-        "cap_proximity": 74.0,
-        "news_volume": 0.0,
-        "insider_buying": 0.0,
-        "volume_spike": 42.3
+        "volume_spike": 33.6
       }
     },
     {
       "ticker": "NVT",
-      "score": 41.1,
-      "market_cap": 19147753472.0,
-      "market_cap_vs_sp500_floor_pct": 198.9,
+      "score": 57.0,
+      "market_cap": 19618004992.0,
+      "market_cap_vs_sp500_floor_pct": 202.3,
       "trailing_eps": 4.12,
-      "news_count": 19,
+      "news_count": 54,
       "insider_buys": 0,
-      "price": 121.46,
-      "change_pct": 0.65,
-      "volume_ratio": 0.53,
+      "price": 121.4,
+      "change_pct": 2.46,
+      "volume_ratio": 0.73,
       "detail": {
-        "cap_proximity": 65.5,
-        "news_volume": 22.7,
+        "cap_proximity": 65.1,
+        "news_volume": 100.0,
         "insider_buying": 0.0,
-        "volume_spike": 37.8
+        "volume_spike": 44.9
       }
     },
     {
-      "ticker": "CW",
-      "score": 41.0,
-      "market_cap": 18309148672.0,
-      "market_cap_vs_sp500_floor_pct": 190.2,
-      "trailing_eps": 14.84,
-      "news_count": 7,
-      "insider_buys": 0,
-      "price": 509.75,
-      "change_pct": 3.42,
-      "volume_ratio": 0.99,
+      "ticker": "NLY",
+      "score": 56.1,
+      "market_cap": 14173655040.0,
+      "market_cap_vs_sp500_floor_pct": 146.2,
+      "trailing_eps": 1.44,
+      "news_count": 49,
+      "insider_buys": 1,
+      "price": 17.99,
+      "change_pct": -0.94,
+      "volume_ratio": 0.6,
       "detail": {
-        "cap_proximity": 62.7,
-        "news_volume": 8.3,
-        "insider_buying": 0.0,
-        "volume_spike": 80.1
+        "cap_proximity": 47.0,
+        "news_volume": 45.8,
+        "insider_buying": 100.0,
+        "volume_spike": 34.4
       }
     },
     {
-      "ticker": "MEDP",
-      "score": 40.9,
-      "market_cap": 17995024384.0,
-      "market_cap_vs_sp500_floor_pct": 186.9,
-      "trailing_eps": 18.05,
-      "news_count": 28,
+      "ticker": "UTHR",
+      "score": 53.7,
+      "market_cap": 23989379072.0,
+      "market_cap_vs_sp500_floor_pct": 247.4,
+      "trailing_eps": 26.98,
+      "news_count": 32,
       "insider_buys": 0,
-      "price": 641.9,
-      "change_pct": 2.51,
+      "price": 563.28,
+      "change_pct": 1.25,
+      "volume_ratio": 0.81,
+      "detail": {
+        "cap_proximity": 79.6,
+        "news_volume": 45.9,
+        "insider_buying": 0.0,
+        "volume_spike": 47.2
+      }
+    },
+    {
+      "ticker": "MTSI",
+      "score": 49.8,
+      "market_cap": 19228372992.0,
+      "market_cap_vs_sp500_floor_pct": 198.3,
+      "trailing_eps": 4.4,
+      "news_count": 56,
+      "insider_buys": 0,
+      "price": 250.41,
+      "change_pct": -2.11,
+      "volume_ratio": 0.76,
+      "detail": {
+        "cap_proximity": 63.8,
+        "news_volume": 66.5,
+        "insider_buying": 0.0,
+        "volume_spike": 46.1
+      }
+    },
+    {
+      "ticker": "THC",
+      "score": 46.8,
+      "market_cap": 24782909440.0,
+      "market_cap_vs_sp500_floor_pct": 255.6,
+      "trailing_eps": 34.85,
+      "news_count": 4,
+      "insider_buys": 0,
+      "price": 311.39,
+      "change_pct": 0.76,
       "volume_ratio": 0.84,
       "detail": {
-        "cap_proximity": 61.6,
-        "news_volume": 18.0,
+        "cap_proximity": 82.3,
+        "news_volume": 4.2,
         "insider_buying": 0.0,
-        "volume_spike": 65.3
+        "volume_spike": 47.8
       }
     },
     {
-      "ticker": "RBC",
-      "score": 40.9,
-      "market_cap": 16815313920.0,
-      "market_cap_vs_sp500_floor_pct": 174.6,
-      "trailing_eps": 11.18,
-      "news_count": 22,
+      "ticker": "FTI",
+      "score": 46.7,
+      "market_cap": 24123222016.0,
+      "market_cap_vs_sp500_floor_pct": 248.8,
+      "trailing_eps": 3.18,
+      "news_count": 5,
       "insider_buys": 0,
-      "price": 529.38,
-      "change_pct": 0.63,
-      "volume_ratio": 0.97,
+      "price": 62.04,
+      "change_pct": 1.11,
+      "volume_ratio": 0.91,
       "detail": {
-        "cap_proximity": 57.6,
-        "news_volume": 25.9,
+        "cap_proximity": 80.1,
+        "news_volume": 6.9,
         "insider_buying": 0.0,
-        "volume_spike": 69.2
+        "volume_spike": 52.7
+      }
+    },
+    {
+      "ticker": "ENTG",
+      "score": 46.0,
+      "market_cap": 22342416384.0,
+      "market_cap_vs_sp500_floor_pct": 230.4,
+      "trailing_eps": 2.54,
+      "news_count": 12,
+      "insider_buys": 0,
+      "price": 146.22,
+      "change_pct": 1.04,
+      "volume_ratio": 1.11,
+      "detail": {
+        "cap_proximity": 74.2,
+        "news_volume": 12.5,
+        "insider_buying": 0.0,
+        "volume_spike": 64.0
+      }
+    },
+    {
+      "ticker": "VNOM",
+      "score": 45.5,
+      "market_cap": 20479590400.0,
+      "market_cap_vs_sp500_floor_pct": 211.2,
+      "trailing_eps": 1.28,
+      "news_count": 5,
+      "insider_buys": 0,
+      "price": 39.13,
+      "change_pct": -1.09,
+      "volume_ratio": 1.73,
+      "detail": {
+        "cap_proximity": 68.0,
+        "news_volume": 7.6,
+        "insider_buying": 0.0,
+        "volume_spike": 100.0
+      }
+    },
+    {
+      "ticker": "USFD",
+      "score": 45.2,
+      "market_cap": 23646150656.0,
+      "market_cap_vs_sp500_floor_pct": 243.9,
+      "trailing_eps": 3.58,
+      "news_count": 2,
+      "insider_buys": 0,
+      "price": 110.14,
+      "change_pct": 0.08,
+      "volume_ratio": 0.86,
+      "detail": {
+        "cap_proximity": 78.5,
+        "news_volume": 6.0,
+        "insider_buying": 0.0,
+        "volume_spike": 47.3
+      }
+    },
+    {
+      "ticker": "TOST",
+      "score": 44.9,
+      "market_cap": 19783049216.0,
+      "market_cap_vs_sp500_floor_pct": 204.0,
+      "trailing_eps": 0.9,
+      "news_count": 37,
+      "insider_buys": 0,
+      "price": 34.05,
+      "change_pct": 2.53,
+      "volume_ratio": 0.66,
+      "detail": {
+        "cap_proximity": 65.7,
+        "news_volume": 39.8,
+        "insider_buying": 0.0,
+        "volume_spike": 40.8
+      }
+    },
+    {
+      "ticker": "XPO",
+      "score": 44.7,
+      "market_cap": 22669135872.0,
+      "market_cap_vs_sp500_floor_pct": 233.8,
+      "trailing_eps": 4.27,
+      "news_count": 11,
+      "insider_buys": 0,
+      "price": 194.57,
+      "change_pct": 3.36,
+      "volume_ratio": 0.62,
+      "detail": {
+        "cap_proximity": 75.2,
+        "news_volume": 15.7,
+        "insider_buying": 0.0,
+        "volume_spike": 39.7
+      }
+    },
+    {
+      "ticker": "SITM",
+      "score": 42.6,
+      "market_cap": 14640238592.0,
+      "market_cap_vs_sp500_floor_pct": 151.0,
+      "trailing_eps": 0.33,
+      "news_count": 81,
+      "insider_buys": 0,
+      "price": 161.54,
+      "change_pct": -0.9,
+      "volume_ratio": 0.33,
+      "detail": {
+        "cap_proximity": 48.6,
+        "news_volume": 81.9,
+        "insider_buying": 0.0,
+        "volume_spike": 18.9
+      }
+    },
+    {
+      "ticker": "NTNX",
+      "score": 42.4,
+      "market_cap": 13749472256.0,
+      "market_cap_vs_sp500_floor_pct": 141.8,
+      "trailing_eps": 5.17,
+      "news_count": 61,
+      "insider_buys": 0,
+      "price": 50.44,
+      "change_pct": 0.18,
+      "volume_ratio": 0.53,
+      "detail": {
+        "cap_proximity": 45.6,
+        "news_volume": 83.3,
+        "insider_buying": 0.0,
+        "volume_spike": 29.3
+      }
+    },
+    {
+      "ticker": "WWD",
+      "score": 42.1,
+      "market_cap": 21946148864.0,
+      "market_cap_vs_sp500_floor_pct": 226.3,
+      "trailing_eps": 9.49,
+      "news_count": 2,
+      "insider_buys": 0,
+      "price": 376.19,
+      "change_pct": 1.59,
+      "volume_ratio": 0.8,
+      "detail": {
+        "cap_proximity": 72.8,
+        "news_volume": 5.1,
+        "insider_buying": 0.0,
+        "volume_spike": 47.3
+      }
+    },
+    {
+      "ticker": "RS",
+      "score": 41.9,
+      "market_cap": 20912672768.0,
+      "market_cap_vs_sp500_floor_pct": 215.7,
+      "trailing_eps": 21.45,
+      "news_count": 9,
+      "insider_buys": 0,
+      "price": 410.52,
+      "change_pct": 1.03,
+      "volume_ratio": 0.62,
+      "detail": {
+        "cap_proximity": 69.4,
+        "news_volume": 18.1,
+        "insider_buying": 0.0,
+        "volume_spike": 35.7
+      }
+    },
+    {
+      "ticker": "RGLD",
+      "score": 41.1,
+      "market_cap": 21828519936.0,
+      "market_cap_vs_sp500_floor_pct": 225.1,
+      "trailing_eps": 10.27,
+      "news_count": 9,
+      "insider_buys": 0,
+      "price": 258.19,
+      "change_pct": 1.05,
+      "volume_ratio": 0.41,
+      "detail": {
+        "cap_proximity": 72.5,
+        "news_volume": 12.2,
+        "insider_buying": 0.0,
+        "volume_spike": 23.7
+      }
+    },
+    {
+      "ticker": "LAMR",
+      "score": 39.2,
+      "market_cap": 15499128832.0,
+      "market_cap_vs_sp500_floor_pct": 159.8,
+      "trailing_eps": 5.74,
+      "news_count": 32,
+      "insider_buys": 0,
+      "price": 152.58,
+      "change_pct": 0.63,
+      "volume_ratio": 0.85,
+      "detail": {
+        "cap_proximity": 51.4,
+        "news_volume": 43.6,
+        "insider_buying": 0.0,
+        "volume_spike": 48.1
+      }
+    },
+    {
+      "ticker": "H",
+      "score": 38.9,
+      "market_cap": 16666395648.0,
+      "market_cap_vs_sp500_floor_pct": 171.9,
+      "trailing_eps": 1.92,
+      "news_count": 21,
+      "insider_buys": 0,
+      "price": 178.46,
+      "change_pct": -1.41,
+      "volume_ratio": 0.96,
+      "detail": {
+        "cap_proximity": 55.3,
+        "news_volume": 28.2,
+        "insider_buying": 0.0,
+        "volume_spike": 56.3
       }
     }
   ],
